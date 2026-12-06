@@ -74,8 +74,13 @@ cursor: pointer;
   .image-container {
 display: flex;
     justify-content: space-between; /* horizontal alignment
-
 }
+  
+    .fixed-size {
+     width: 150px;
+     height: 100px;
+        }
+
 .Image1 {
 width: 10%;
 height: auto;
@@ -119,8 +124,12 @@ height: auto;
 <div class="main-content">
 <div class="container">
 <div class="image-gallery">
-<img src="https://i.pinimg.com/1200x/7c/27/11/7c2711df8dbad551398b91e63b7b4006.jpg" alt="Image1" class="thumbnail" onclick="window.location.href='https://student-202336684.github.io/202336684_Assignment_1/';">
-<img src="https://i.pinimg.com/1200x/e1/fe/10/e1fe102aeac6bbf9283c58f26287da19.jpg" alt="Image2" class="thumbnail" onclick="window.location.href='https://student-202336684.github.io/202336684_Assignment_Article_2/';">
+<img src="https://i.pinimg.com/1200x/7c/27/11/7c2711df8dbad551398b91e63b7b4006.jpg" alt="Image1" class="thumbnail" onclick="window.location.href='https://student-202336684.github.io/202336684_Assignment_1/';"
+  class="fixed-size"
+        alt="Fixed Size Image">
+<img src="https://i.pinimg.com/1200x/e1/fe/10/e1fe102aeac6bbf9283c58f26287da19.jpg" alt="Image2" class="thumbnail" onclick="window.location.href='https://student-202336684.github.io/202336684_Assignment_Article_2/';"
+  class="fixed-size"
+        alt="Fixed Size Image">
 </div>
 </div>
 </div>
